@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<canvas id="heartCanvas"></canvas>
+
+<!-- LANDING -->
+<section id="landing">
+    <div class="hero">
+        <h1 id="title">Happy Birthday Hadis ❤️</h1>
+        <p id="subtitle">A Special Gift For You</p>
+        <button id="giftBtn">🎁 Open Your Gift</button>
+    </div>
+</section>
+
+<!-- MEMORIES -->
+<section id="memories" class="hidden">
+
+    <h2 class="sectionTitle">Our Memories ❤️</h2>
+
+    <div class="gallery">
+        <div class="card"><img src="images/image1.jpg"><p>Partners in crime</p></div>
+        <div class="card"><img src="images/image2.jpg"><p>Pretty girls, prettier memories</p></div>
+        <div class="card"><img src="images/image3.jpg"><p>Same energy</p></div>
+    </div>
+
+    <div class="letter">
+        <h2>A Letter For You ❤️</h2>
+        <p id="letterText"></p>
+    </div>
+
+    <!-- CANDLE -->
+    <div class="candle-container">
+        <div class="candle">
+            <div class="flame"></div>
+        </div>
+
+        <button id="wishBtn">Blow Candle</button>
+    </div>
+
+    <!-- FINAL -->
+    <div id="finalMessage">
+        <h1>Happy Birthday ❤️</h1>
+    </div>
+
+</section>
+
+<audio id="music" loop>
+    <source src="music/birthday.mp3" type="audio/mpeg">
+</audio>
+
+<script src="main.js"></script>
+</body>
+</html>

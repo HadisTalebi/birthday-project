@@ -1,0 +1,156 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#000;
+color:#fff;
+font-family:Poppins;
+overflow-x:hidden;
+}
+
+#heartCanvas{
+position:fixed;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+/* LANDING */
+#landing{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+#title{
+font-size:60px;
+font-family:'Great Vibes';
+text-shadow:0 0 20px red;
+}
+
+#giftBtn{
+margin-top:30px;
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:#ff003c;
+color:#fff;
+cursor:pointer;
+}
+
+/* MEMORIES */
+.hidden{display:none;}
+
+#memories{
+padding:80px 20px;
+}
+
+.sectionTitle{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.card img{
+    width:100%;
+    height:500px;   
+    object-fit:cover; 
+    border-radius:10px;
+}
+
+/* LETTER */
+.letter{
+margin-top:60px;
+text-align:center;
+}
+
+#letterText{
+white-space:pre-line;
+font-size:18px;
+min-height:120px;
+}
+
+/* CANDLE */
+.candle-container{
+margin-top:80px;
+text-align:center;
+}
+
+.candle{
+width:20px;
+height:70px;
+background:#fff;
+margin:auto;
+position:relative;
+border-radius:5px;
+}
+
+.candle::before{
+content:"";
+position:absolute;
+top:-10px;
+left:50%;
+transform:translateX(-50%);
+width:3px;
+height:10px;
+background:#333;
+}
+
+.flame{
+position:absolute;
+top:-25px;
+left:50%;
+transform:translateX(-50%);
+width:14px;
+height:14px;
+background:orange;
+border-radius:50%;
+box-shadow:0 0 15px orange;
+animation:flicker 0.2s infinite alternate;
+}
+
+@keyframes flicker{
+from{transform:translateX(-50%) scale(1);}
+to{transform:translateX(-50%) scale(1.2);}
+}
+
+/* FINAL */
+#finalMessage{
+margin-top:80px;
+text-align:center;
+opacity:0;
+transition:1s;
+}
+
+#wishBtn{
+    margin-top:30px;
+    padding:14px 30px;
+    border:none;
+    border-radius:40px;
+    cursor:pointer;
+
+    background:#ff003c;
+    color:white;
+
+    font-size:16px;
+    font-weight:600;
+
+    box-shadow:0 0 15px rgba(255,0,60,0.6);
+    transition:0.3s;
+}
+
+#wishBtn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 25px rgba(255,0,60,0.9);
+}
